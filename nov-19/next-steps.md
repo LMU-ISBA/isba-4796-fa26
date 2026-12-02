@@ -70,7 +70,7 @@ and body should show. Crop out your inbox list and any other email.
 Don't commit a transcript or a screenshot with your stakeholder's internal
 information until your stakeholder agrees to the repository.
 
-## Update your TASKS.md
+## Update your TASKS.md and README.md
 
 One driver per team does this. Everyone else pulls afterward. If you're
 working alone, you're the driver.
@@ -83,7 +83,8 @@ working alone, you're the driver.
 6. Tell your teammates to pull.
 
 ```text
-Update TASKS.md in this repository. Pull first. Keep the format of the file.
+Update TASKS.md and README.md in this repository. Pull first. Keep the format
+of each file.
 
 1. Replace TASK-3 with "TASK-3: Fill in the PRD for the stakeholder meeting."
    Due: Thu Dec 10, 11:59 PM. Acceptance items:
@@ -139,7 +140,25 @@ Update TASKS.md in this repository. Pull first. Keep the format of the file.
    Add this line under the task: "The recorded presentation moved to
    January, after the first stakeholder meeting."
 
-7. Leave TASK-1, TASK-2, and every other line as they are.
+7. In README.md, make these changes:
+   - Delete the line that says to leave "Recorded presentation link" empty,
+     and delete the "Recorded presentation link:" line in the Team section.
+   - In "What's in this repository," add "meetings/ holds one folder per
+     meeting, with its agenda, outreach, notes, and media."
+   - In the dates under Tasks, replace the TASK-4 line with "Mon Dec 7,
+     11:59 PM: TASK-4, the stakeholder email." Replace the TASK-5 line with
+     "TASK-5, the written stand-up, was dropped." Replace the Dec 10 line
+     with "Thu Dec 10, 11:59 PM: TASK-3, TASK-6, TASK-7, and TASK-8."
+   - Under "Due Thu, Dec 10, 11:59 PM," replace the ISBA 4796 line with
+     "ISBA 4796 students submit the repository link in Brightspace on Thu
+     Nov 19 and again on Thu Dec 10."
+   - In the list under "The repository holds:", replace the interview notes
+     line with "Your meeting folder in meetings/, with the agenda, a record of
+     your email, and a screenshot of the sent message." Change the reply line
+     to say the reply is in the meeting folder. Delete the stand-up line and
+     the recorded presentation line.
+
+8. Leave TASK-1, TASK-2, and every other line in both files as they are.
 
 Show me the diff. Wait for my review. Then commit with a message that starts
 with TASK-4 and push to main.
