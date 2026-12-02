@@ -10,7 +10,7 @@ the email.
 
 ## Dates
 
-- Fri Dec 4, 11:59 PM: send your stakeholder email.
+- Mon Dec 7, 11:59 PM: send your stakeholder email.
 - Thu Dec 10, 11:59 PM: push everything to `main` on GitHub.
 
 You don't have to push before Dec 10, but commit and push each time you finish
@@ -95,7 +95,7 @@ Update TASKS.md in this repository. Pull first. Keep the format of the file.
    - PRD.md is committed and pushed to main.
 
 2. Replace TASK-4 with "TASK-4: Send the stakeholder email."
-   Due: Fri Dec 4, 11:59 PM. Acceptance items:
+   Due: Mon Dec 7, 11:59 PM. Acceptance items:
    - The email goes to the first contact on the roster. If that's a professor,
      the email asks the professor to set up our kickoff. If that's a teammate,
      the teammate emails their manager. If another team shares our first

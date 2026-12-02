@@ -66,7 +66,7 @@ Between sessions you work through asynchronous modules in Brightspace. That is
 where most of the reading happens. Three of our sessions work a single practice
 case, where I play the stakeholder and you interview me. The last one is for
 your capstone project. On Nov 19 you get your project and your team. After that,
-your team contacts your stakeholder by Fri Dec 4 and pushes its work by Thu
+your team contacts your stakeholder by Mon Dec 7 and pushes its work by Thu
 Dec 10 at 11:59 PM. We don't meet on Dec 10.
 
 You work with an AI coding agent throughout, and you keep a research wiki that
@@ -102,7 +102,7 @@ teammates and your faculty advisor added
 are serving the right person, solving the right problem, and measuring the
 right thing, due Thu Dec 10 at 11:59 PM. If the conversation moves to January,
 your meeting folder is the evidence instead: an agenda, a record of your email
-sent by Fri Dec 4, and a screenshot of the sent message
+sent by Mon Dec 7, and a screenshot of the sent message
 - Team process - your team's TASKS.md kept current, with commits that show
 each teammate's work, due Thu Dec 10 at 11:59 PM. The Thu Dec 3 stand-up was
 dropped on Nov 30, and the recorded presentation was dropped on Dec 2. Your
@@ -165,8 +165,8 @@ C+ (77-79), C (73-76), C- (70-72), D (60-69), F (below 60).
 | 11   | Nov 9 to 13     | no. The Thu Nov 12 session is canceled                                              | Agile and Scrum in practice                                                                                                                              | none                                                                         |
 | 12   | Nov 16 to 20    | **Thu Nov 19, joint with ISBA 3720, in Hilton 115**                                 | Projects are assigned, teams form, and each project gets a faculty advisor. You start scoping your project                                               | **Projects assigned, teams form (Thu Nov 19).** Capstone repository created (Thu Nov 19) |
 | 13   | Nov 23 to 27    | no                                                                                  | Thanksgiving. Your team's work continues, but we do not meet                                                                                             | none                                                                         |
-| 14   | Nov 30 to Dec 4 | no                                                                                  | Contacting your stakeholder                                                                                                                              | Stakeholder email sent (Fri Dec 4)                                           |
-| 15   | Dec 7 to 11     | no. The Thu Dec 10 session is canceled                                              | Finishing your scope, the retrospective, and handoff to ISBA 4797                                                                                        | Stakeholder confirmation and preliminary PRD (Thu Dec 10, 11:59 PM)                         |
+| 14   | Nov 30 to Dec 4 | no                                                                                  | Contacting your stakeholder                                                                                                                              | none                                                                         |
+| 15   | Dec 7 to 11     | no. The Thu Dec 10 session is canceled                                              | Finishing your scope, the retrospective, and handoff to ISBA 4797                                                                                        | Stakeholder email sent (Mon Dec 7, 11:59 PM). Stakeholder confirmation and preliminary PRD (Thu Dec 10, 11:59 PM) |
 
 
 If you want to use an internship as your capstone, you have until Thu Oct 22 to
@@ -187,7 +187,7 @@ Fri Sep 4 is the last day to add or drop without a W. Fri Nov 13 is the last day
 to withdraw.
 
 **The capstone session** was Thu Nov 19 in Hilton 115. We don't meet on Thu
-Dec 3 or Thu Dec 10. Your team sends its stakeholder email by Fri Dec 4 and
+Dec 3 or Thu Dec 10. Your team sends its stakeholder email by Mon Dec 7 at 11:59 PM and
 pushes its work by Thu Dec 10 at 11:59 PM. I read your repository in place of
 asking questions on Dec 10. If your capstone is an internship or your own
 project, you do the same work alone.
