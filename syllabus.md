@@ -57,17 +57,17 @@ By the end of this course you will be able to:
 
 ## Instructional methods
 
-The course meets six times, always on a Thursday. Two of those sessions run
+The course meets five times, always on a Thursday. Two of those sessions run
 jointly with ISBA 3720, on Thu Sep 3 and Thu Nov 19. We meet in Hilton 106,
 except on Nov 19, when we meet in Hilton 115. You also book one
 15-minute individual meeting with me on Zoom in week 2.
 
 Between sessions you work through asynchronous modules in Brightspace. That is
 where most of the reading happens. Three of our sessions work a single practice
-case, where I play the stakeholder and you interview me. The last two are for
-your capstone project. On Nov 19 you get your project and your team. On Dec 10
-I ask each team about its work. In between, each of you commits a written
-stand-up on Thu Dec 3.
+case, where I play the stakeholder and you interview me. The last one is for
+your capstone project. On Nov 19 you get your project and your team. After that,
+your team contacts your stakeholder by Fri Dec 4 and pushes its work by Thu
+Dec 10 at 11:59 PM. We don't meet on Dec 10.
 
 You work with an AI coding agent throughout, and you keep a research wiki that
 the agent maintains for you.
@@ -100,12 +100,13 @@ repository, created from the capstone starter template on Thu Nov 19, with your
 teammates and your faculty advisor added
 - Stakeholder confirmation - written confirmation from your stakeholder that you
 are serving the right person, solving the right problem, and measuring the
-right thing, due Thu Dec 10 at 11:59 PM. If your stakeholder moves the conversation to
-January, record that and show your attempts
-- Team process and recorded presentation - your team's TASKS.md kept current,
-your own stand-up committed to your capstone repository on Thu Dec 3, and a
-recorded presentation of five minutes or less in which every teammate speaks,
-due Thu Dec 10 at 11:59 PM
+right thing, due Thu Dec 10 at 11:59 PM. If the conversation moves to January,
+your meeting folder is the evidence instead: an agenda, a record of your email
+sent by Fri Dec 4, and a screenshot of the sent message
+- Team process and recorded presentation - your team's TASKS.md kept current
+and a recorded presentation of five minutes or less in which every teammate
+speaks, due Thu Dec 10 at 11:59 PM. The Thu Dec 3 stand-up was dropped on
+Nov 30
 - PRD - your initial product brief and the preliminary PRD it becomes, with your
 stakeholder notes, due Thu Dec 10 at 11:59 PM
 
@@ -164,8 +165,8 @@ C+ (77-79), C (73-76), C- (70-72), D (60-69), F (below 60).
 | 11   | Nov 9 to 13     | no. The Thu Nov 12 session is canceled                                              | Agile and Scrum in practice                                                                                                                              | none                                                                         |
 | 12   | Nov 16 to 20    | **Thu Nov 19, joint with ISBA 3720, in Hilton 115**                                 | Projects are assigned, teams form, and each project gets a faculty advisor. You start scoping your project                                               | **Projects assigned, teams form (Thu Nov 19).** Capstone repository created (Thu Nov 19) |
 | 13   | Nov 23 to 27    | no                                                                                  | Thanksgiving. Your team's work continues, but we do not meet                                                                                             | none                                                                         |
-| 14   | Nov 30 to Dec 4 | no. The Thu Dec 3 stand-up is written                                               | Meeting your stakeholder                                                                                                                                 | Written stand-up, committed to your capstone repository (Thu Dec 3)          |
-| 15   | Dec 7 to 11     | **Thu Dec 10, questions on your project, Hilton 106**                               | Finishing your scope, the retrospective, and handoff to ISBA 4797                                                                                        | Stakeholder confirmation, preliminary PRD, and recorded presentation (Thu Dec 10, 11:59 PM) |
+| 14   | Nov 30 to Dec 4 | no                                                                                  | Contacting your stakeholder                                                                                                                              | Stakeholder email sent (Fri Dec 4)                                           |
+| 15   | Dec 7 to 11     | no. The Thu Dec 10 session is canceled                                              | Finishing your scope, the retrospective, and handoff to ISBA 4797                                                                                        | Stakeholder confirmation, preliminary PRD, and recorded presentation (Thu Dec 10, 11:59 PM) |
 
 
 If you want to use an internship as your capstone, you have until Thu Oct 22 to
@@ -185,12 +186,11 @@ register.
 Fri Sep 4 is the last day to add or drop without a W. Fri Nov 13 is the last day
 to withdraw.
 
-**Capstone sessions** happen in our scheduled slot on Thu Nov 19 and Thu Dec 10.
-Nov 19 is in Hilton 115, and Dec 10 is in Hilton 106. We don't meet on Thu Dec
-3. Each of you commits a written stand-up to your capstone repository that day.
-On Dec 10, I ask each team questions about its project, and any teammate may
-get one. You use the rest of the slot to work on what's due at 11:59 PM that night. If
-your capstone is an internship or your own project, you do the same work alone.
+**The capstone session** was Thu Nov 19 in Hilton 115. We don't meet on Thu
+Dec 3 or Thu Dec 10. Your team sends its stakeholder email by Fri Dec 4 and
+pushes its work by Thu Dec 10 at 11:59 PM. Your recorded presentation takes the
+place of the Dec 10 questions. If your capstone is an internship or your own
+project, you do the same work alone.
 
 **Your individual meeting** in week 2 is 15 minutes on Zoom. Submit your
 self-discovery interview first.
@@ -251,9 +251,6 @@ Emergencies sit outside all of this. Serious illness, hospitalization, a death i
 the family: the three-absence count doesn't apply. Tell me when you're able and
 we'll work out a plan for the rest of the term.
 
-The Thu Dec 10 session is not reschedulable except in a genuine emergency. It's
-the one time I ask every team about its project in person.
-
 ## How the course runs between sessions
 
 Course materials, modules, and due dates are in Brightspace. Your project work
@@ -278,7 +275,7 @@ You are expected to use AI in this course, including an AI coding agent.
 
 What is assessed is your judgment, not just the output. Be ready to explain what
 you submitted, why you did it that way, and what you would do if a constraint
-changed. That is the whole point of the questions on Dec 10, and it is why work you
+changed. That is the whole point of the recorded presentation, and it is why work you
 cannot explain does not earn credit here.
 
 **ITS Service Desk:** 310-338-7777 or 213-736-1097, [servicedesk@lmu.edu](mailto:servicedesk@lmu.edu),
