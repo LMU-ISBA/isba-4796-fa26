@@ -75,8 +75,8 @@ location announced in class. Downloading does not submit your work.
 | Thu Oct 22 | Internship secured |
 | Fri Nov 13 | Last day to withdraw |
 | Thu Nov 19 | Projects assigned, teams form, and capstone repository created |
-| Thu Dec 3 | Written stand-up |
-| Thu Dec 10, 11:59 PM | Stakeholder confirmation, preliminary PRD, and recorded presentation |
+| Fri Dec 4, 11:59 PM | Stakeholder email sent |
+| Thu Dec 10, 11:59 PM | Stakeholder confirmation and preliminary PRD |
 
 This repository is read-only for students. Your work lives in your own capstone
 project repository.

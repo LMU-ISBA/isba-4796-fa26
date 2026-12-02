@@ -1,6 +1,6 @@
 # Capstone next steps after Thanksgiving
 
-Updated Mon Nov 30, 2026. For every capstone team, ISBA 4796 and ISBA 3720.
+Updated Wed Dec 2, 2026. For every capstone team, ISBA 4796 and ISBA 3720.
 
 Welcome back. You have two weeks left in the term, and most stakeholders are
 busy in December. So the plan changes in two ways. Your first stakeholder
@@ -24,16 +24,20 @@ something. Your advisor reads `main`, and work that isn't there isn't handed in.
   of your email, and a screenshot of the sent message.
 - Your stakeholder's written confirmation, if you met before Dec 10. If you
   didn't, a note that the meeting moved to January.
-- Your recorded presentation, linked in the Team section of `README.md`.
 - `TASKS.md` with every task in the right section.
 
-The Thu Dec 3 stand-up is dropped. If you already committed one, keep it.
+The Thu Dec 3 stand-up and the recorded presentation are dropped. If you
+already committed a stand-up or made a recording, keep it. Your team presents
+in January instead, after your first stakeholder meeting.
 
 ## Who you email
 
 Email the first contact on the roster, whoever that is. If your first contact
 is a professor, email that professor to set up your kickoff, and the professor
-decides when the stakeholder joins. This replaces the line in
+decides when the stakeholder joins. If your first contact is a teammate, that
+teammate emails their manager. The two baseball teams share a first contact,
+so they send one joint email to Brad Haskell. If you're working alone, you
+email your manager or stakeholder. This replaces the line in
 `stakeholder/email.md` that says to skip the email.
 
 Copy your advisor. Send it unless your advisor has told you to hold. If your
@@ -68,7 +72,8 @@ information until your stakeholder agrees to the repository.
 
 ## Update your TASKS.md
 
-One driver per team does this. Everyone else pulls afterward.
+One driver per team does this. Everyone else pulls afterward. If you're
+working alone, you're the driver.
 
 1. Open your team's repository in Claude Code.
 2. Copy the prompt below.
@@ -92,7 +97,9 @@ Update TASKS.md in this repository. Pull first. Keep the format of the file.
 2. Replace TASK-4 with "TASK-4: Send the stakeholder email."
    Due: Fri Dec 4, 11:59 PM. Acceptance items:
    - The email goes to the first contact on the roster. If that's a professor,
-     the email asks the professor to set up our kickoff.
+     the email asks the professor to set up our kickoff. If that's a teammate,
+     the teammate emails their manager. If another team shares our first
+     contact, both teams send one joint email.
    - The email is drafted from stakeholder/email.md and offers three times.
    - Our advisor is copied.
    - The email is sent, unless our advisor told us to hold.
@@ -124,10 +131,13 @@ Update TASKS.md in this repository. Pull first. Keep the format of the file.
    - If we didn't meet before Dec 10: outreach.md says "Moved to January"
      with the date we expect, and this task stays in To do for the spring.
 
-6. In TASK-8, add this acceptance item after the one about what the recording
-   covers: "The recording also says where the stakeholder meeting stands:
-   the date, or our outreach and the January plan, and our top three agenda
-   questions."
+6. Replace TASK-8 with "TASK-8: Finish the preliminary PRD and submit."
+   Due: Thu Dec 10, 11:59 PM. Acceptance items:
+   - PRD.md marks what's still unconfirmed.
+   - Each teammate has submitted the repository link where their instructor
+     asked for it.
+   Add this line under the task: "The recorded presentation moved to
+   January, after the first stakeholder meeting."
 
 7. Leave TASK-1, TASK-2, and every other line as they are.
 
@@ -144,11 +154,10 @@ one went unaccepted.
 ## ISBA 4796 students only
 
 - The Dec 3 Brightspace entry for the stand-up link is gone.
-- On Thu Dec 10, submit your repository link and your recording link in
-  Brightspace by 11:59 PM. Every student submits, even though your team shares
-  one repository.
-- We don't meet on Thu Dec 10. Your recorded presentation takes the place of
-  the questions I'd have asked in class.
+- On Thu Dec 10, submit your repository link in Brightspace by 11:59 PM.
+  Every student submits, even though your team shares one repository.
+- We don't meet on Thu Dec 10. I read your repository in place of the
+  questions I'd have asked in class.
 - The updated syllabus is in the course repository.
 
 ISBA 3720 students follow Prof Mukherjee's instructions for submitting.

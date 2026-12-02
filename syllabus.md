@@ -103,10 +103,10 @@ are serving the right person, solving the right problem, and measuring the
 right thing, due Thu Dec 10 at 11:59 PM. If the conversation moves to January,
 your meeting folder is the evidence instead: an agenda, a record of your email
 sent by Fri Dec 4, and a screenshot of the sent message
-- Team process and recorded presentation - your team's TASKS.md kept current
-and a recorded presentation of five minutes or less in which every teammate
-speaks, due Thu Dec 10 at 11:59 PM. The Thu Dec 3 stand-up was dropped on
-Nov 30
+- Team process - your team's TASKS.md kept current, with commits that show
+each teammate's work, due Thu Dec 10 at 11:59 PM. The Thu Dec 3 stand-up was
+dropped on Nov 30, and the recorded presentation was dropped on Dec 2. Your
+team presents in January instead, after its first stakeholder meeting
 - PRD - your initial product brief and the preliminary PRD it becomes, with your
 stakeholder notes, due Thu Dec 10 at 11:59 PM
 
@@ -139,7 +139,7 @@ multiplied by 100. The percentages below are rounded to two decimal places.
 | Scrum Open Assessment                           | 75       | 7.89    |
 | Development environment and capstone repository | 100      | 10.53   |
 | Stakeholder confirmation                        | 100      | 10.53   |
-| Team process and recorded presentation          | 250      | 26.32   |
+| Team process                                    | 250      | 26.32   |
 | PRD                                             | 250      | 26.32   |
 | **Total**                                       | **950**  | **100** |
 
@@ -166,7 +166,7 @@ C+ (77-79), C (73-76), C- (70-72), D (60-69), F (below 60).
 | 12   | Nov 16 to 20    | **Thu Nov 19, joint with ISBA 3720, in Hilton 115**                                 | Projects are assigned, teams form, and each project gets a faculty advisor. You start scoping your project                                               | **Projects assigned, teams form (Thu Nov 19).** Capstone repository created (Thu Nov 19) |
 | 13   | Nov 23 to 27    | no                                                                                  | Thanksgiving. Your team's work continues, but we do not meet                                                                                             | none                                                                         |
 | 14   | Nov 30 to Dec 4 | no                                                                                  | Contacting your stakeholder                                                                                                                              | Stakeholder email sent (Fri Dec 4)                                           |
-| 15   | Dec 7 to 11     | no. The Thu Dec 10 session is canceled                                              | Finishing your scope, the retrospective, and handoff to ISBA 4797                                                                                        | Stakeholder confirmation, preliminary PRD, and recorded presentation (Thu Dec 10, 11:59 PM) |
+| 15   | Dec 7 to 11     | no. The Thu Dec 10 session is canceled                                              | Finishing your scope, the retrospective, and handoff to ISBA 4797                                                                                        | Stakeholder confirmation and preliminary PRD (Thu Dec 10, 11:59 PM)                         |
 
 
 If you want to use an internship as your capstone, you have until Thu Oct 22 to
@@ -188,8 +188,8 @@ to withdraw.
 
 **The capstone session** was Thu Nov 19 in Hilton 115. We don't meet on Thu
 Dec 3 or Thu Dec 10. Your team sends its stakeholder email by Fri Dec 4 and
-pushes its work by Thu Dec 10 at 11:59 PM. Your recorded presentation takes the
-place of the Dec 10 questions. If your capstone is an internship or your own
+pushes its work by Thu Dec 10 at 11:59 PM. I read your repository in place of
+asking questions on Dec 10. If your capstone is an internship or your own
 project, you do the same work alone.
 
 **Your individual meeting** in week 2 is 15 minutes on Zoom. Submit your
@@ -260,8 +260,7 @@ Between sessions, Teams is the fastest way to reach me. Office hours
 are bookable at https://calendly.com/greg-lontok
 
 You get feedback on each deliverable within one week of its due date. Feedback
-on your team process and recorded presentation comes in writing within one
-week.
+on your team process comes in writing within one week.
 
 Engagement here looks like working through the module, showing up to the
 sessions you are committed to, and moving your proposal forward between them. If a deliverable does not arrive and I have not heard from
@@ -275,8 +274,7 @@ You are expected to use AI in this course, including an AI coding agent.
 
 What is assessed is your judgment, not just the output. Be ready to explain what
 you submitted, why you did it that way, and what you would do if a constraint
-changed. That is the whole point of the recorded presentation, and it is why work you
-cannot explain does not earn credit here.
+changed. That is why work you cannot explain does not earn credit here.
 
 **ITS Service Desk:** 310-338-7777 or 213-736-1097, [servicedesk@lmu.edu](mailto:servicedesk@lmu.edu),
 [https://its.lmu.edu/servicedesk](https://its.lmu.edu/servicedesk)
